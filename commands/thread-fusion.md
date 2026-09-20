@@ -19,7 +19,7 @@ An F-Thread sends the same prompt to multiple agents, then selects the best resu
 
 2. **Get strategy approval**: Present the strategies and selection criteria to the user.
 
-3. **Launch competing agents**: Use the Task tool to spawn agents simultaneously. Each agent:
+3. **Launch competing agents**: Use the Agent tool to spawn agents simultaneously, passing a supported `subagent_type`. Send them in one message so they run concurrently. Each agent:
    - Gets the same goal but a specific strategy/approach to follow
    - Works in isolation (different file paths or scratchpad areas to avoid conflicts)
    - Does not know about competing agents

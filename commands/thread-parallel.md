@@ -22,7 +22,7 @@ A P-Thread decomposes a task into multiple independent sub-tasks that run simult
    └── Conflict check: [confirm no overlapping files]
    ```
 
-3. **Launch parallel agents**: Use the Task tool to spawn multiple agents simultaneously. Each agent gets:
+3. **Launch parallel agents**: Use the Agent tool to spawn multiple agents simultaneously, passing a supported `subagent_type`. Send them in one message so they run concurrently. Each agent gets:
    - Clear, self-contained instructions
    - Specific file scope boundaries
    - Context about the broader task (but not dependency on other agents)
