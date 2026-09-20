@@ -23,7 +23,7 @@ Thread-Based Engineering solves this by giving you 9 distinct execution patterns
 ### Option 1: Install Script
 
 ```bash
-git clone https://github.com/nicholaspilapil/thread-engineering-kit.git
+git clone https://github.com/lloydpilapil/thread-engineering-kit.git
 cd thread-engineering-kit
 chmod +x install.sh
 ./install.sh /path/to/your/project
